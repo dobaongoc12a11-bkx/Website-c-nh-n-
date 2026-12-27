@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eadcf8">
+  <meta name="description" content="Website giới thiệu Đỗ Bảo Ngọc và tập thể lớp 12A11, Trường THPT Bắc Kiến Xương.">
+  <title>Đỗ Bảo Ngọc | Góc nhỏ của tôi</title>
+  <style>
+    :root{
+      --lavender:#e9def8;--purple:#8467a8;--deep:#51416d;
+      --pink:#f8e2ec;--cream:#fffaff;--ink:#514b5b;--muted:#82788d;
+      --line:#eee4f7;--white:#fff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:78px}
+    body{
+      margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;
+      line-height:1.7;background:linear-gradient(180deg,#f8f3ff 0%,#fff8fb 55%,#f4f0ff 100%);
+    }
+    a{color:inherit}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,250,255,.94);
+      backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{max-width:980px;margin:auto;padding:9px 12px;display:flex;justify-content:center;gap:5px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:var(--deep);font-size:13px;padding:7px 11px;border-radius:22px}
+    nav a:hover,nav a:focus{background:var(--pink);outline:none}
+    .hero{position:relative;overflow:hidden;text-align:center;padding:62px 18px 52px;
+      background:radial-gradient(circle at 12% 20%,rgba(255,255,255,.9) 0 5px,transparent 6px),
+      radial-gradient(circle at 85% 27%,rgba(255,255,255,.9) 0 7px,transparent 8px),
+      linear-gradient(135deg,#e9ddfb,#fbe5ef)}
+    .hero:after{content:"✿";position:absolute;right:8%;bottom:5px;font-size:58px;color:#fff8;transform:rotate(18deg)}
+    .eyebrow{display:inline-block;padding:5px 14px;border-radius:30px;background:#ffffffb8;color:var(--purple);
+      font-size:11px;letter-spacing:2px;font-weight:bold}
+    h1{color:var(--deep);font-size:clamp(30px,7vw,48px);line-height:1.2;margin:17px 0 10px}
+    .hero p{max-width:610px;margin:0 auto}
+    .hero-button{display:inline-block;margin-top:22px;padding:10px 19px;color:white;background:var(--purple);
+      text-decoration:none;border-radius:24px;font-weight:bold;box-shadow:0 5px 14px #8467a833}
+    main{max-width:900px;margin:auto;padding:18px 15px 35px}
+    section{background:#ffffffeb;margin:22px 0;padding:25px;border:1px solid var(--line);
+      border-radius:22px;box-shadow:0 8px 24px #5e467812}
+    .section-label{color:#aa8bc8;font-size:11px;letter-spacing:2px;font-weight:bold}
+    h2{color:var(--deep);margin:3px 0 15px;font-size:25px;line-height:1.3}
+    h3{color:var(--deep);margin:0 0 7px}
+    .profile{display:grid;grid-template-columns:125px 1fr;gap:20px;align-items:center}
+    .avatar{width:116px;height:116px;border-radius:50%;display:grid;place-items:center;font-size:51px;
+      background:linear-gradient(135deg,#eadcfb,#f9dce9);border:5px solid white;box-shadow:0 4px 15px #e5d8ef}
+    .details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:17px}
+    .detail{background:#faf6ff;border-radius:13px;padding:10px 12px;font-size:14px;overflow-wrap:anywhere}
+    .detail strong{display:block;color:var(--purple);font-size:11px;letter-spacing:.5px}
+    .pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+    .pill{background:#f7e9f1;color:#805b78;padding:6px 12px;border-radius:20px;font-size:13px}
+    .class-box{background:linear-gradient(135deg,#f7efff,#fff0f5);padding:18px;border-radius:16px;margin-top:14px}
+    .quote{border-left:4px solid #c7a9e5;padding:11px 15px;background:#fbf8ff;border-radius:0 12px 12px 0;color:#6e5b83;font-style:italic}
+    .small{font-size:13px;color:var(--muted)}
+    footer{text-align:center;padding:28px 15px 38px;color:#786b88;font-size:13px}
+    @media(max-width:560px){
+      nav{gap:1px}nav a{font-size:12px;padding:7px 8px}
+      .hero{padding:48px 16px 40px}section{padding:19px;margin:16px 0}
+      .profile{grid-template-columns:1fr;text-align:center}.avatar{margin:auto}
+      .details{grid-template-columns:1fr;text-align:left}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav aria-label="Điều hướng chính">
+      <a href="#home">Trang chủ</a>
+      <a href="#about">Bản thân</a>
+      <a href="#class">Lớp của tôi</a>
+      <a href="#dream">Ước mơ</a>
+    </nav>
+  </div>
+
+  <header class="hero" id="home">
+    <span class="eyebrow">MY LITTLE WEBSITE</span>
+    <h1>Xin chào, mình là<br>Đỗ Bảo Ngọc ♡</h1>
+    <p>Chào mừng bạn đến với góc nhỏ của mình — nơi lưu giữ những điều mình yêu thích, những kỷ niệm tuổi học trò và ước mơ khám phá thế giới.</p>
+    <a class="hero-button" href="#about">Khám phá nhé ↓</a>
+  </header>
+
+  <main>
+    <section id="about">
+      <span class="section-label">01 — ABOUT ME</span>
+      <h2>Đôi nét về bản thân</h2>
+      <div class="profile">
+        <div class="avatar" aria-label="Hoa tulip trang trí">🌷</div>
+        <div>
+          <p>Xin chào! Mình là <strong>Đỗ Bảo Ngọc</strong>, hiện đang là học sinh lớp <strong>12A11</strong>, Trường THPT Bắc Kiến Xương. Mình thích nghe nhạc và đọc truyện. Đó là những sở thích giúp mình thư giãn, tận hưởng những khoảng thời gian riêng và khám phá thêm nhiều câu chuyện thú vị.</p>
+        </div>
+      </div>
+      <div class="details">
+        <div class="detail"><strong>HỌ VÀ TÊN</strong>Đỗ Bảo Ngọc</div>
+        <div class="detail"><strong>NGÀY SINH</strong>04/06/2009</div>
+        <div class="detail"><strong>LỚP</strong>12A11</div>
+        <div class="detail"><strong>TRƯỜNG</strong>Trường THPT Bắc Kiến Xương</div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">🎧 Thích nghe nhạc</span>
+        <span class="pill">📖 Thích đọc truyện</span>
+        <span class="pill">🌷 Góc nhỏ của riêng mình</span>
+      </div>
+    </section>
+
+    <section id="class">
+      <span class="section-label">02 — MY CLASS</span>
+      <h2>Tập thể lớp 12A11 thân yêu</h2>
+      <p>Đối với mình, lớp học không chỉ là nơi tiếp thu kiến thức mà còn là nơi lưu giữ những khoảnh khắc đáng nhớ của tuổi học trò. 12A11 là một tập thể vui vẻ, năng động, nơi mỗi ngày đến trường đều có thêm những câu chuyện và kỷ niệm để nhớ.</p>
+      <div class="class-box">
+        <h3>♡ 12A11 — VUI VẺ & NĂNG ĐỘNG ♡</h3>
+        <p>Mình yêu quý bầu không khí tích cực, sự nhiệt tình và những khoảnh khắc được học tập, hoạt động cùng các bạn. Mong rằng chúng mình sẽ luôn đoàn kết, cùng nhau cố gắng và tạo nên thật nhiều kỷ niệm đẹp dưới mái trường THPT Bắc Kiến Xương.</p>
+      </div>
+    </section>
+
+    <section id="dream">
+      <span class="section-label">03 — MY DREAM</span>
+      <h2>Ước mơ: Đi và khám phá thế giới</h2>
+      <p>Mình mong muốn được đi khắp nơi, khám phá những vùng đất mới, ngắm nhìn cảnh đẹp và tìm hiểu những điều thú vị của thế giới rộng lớn. Với mình, mỗi chuyến đi sẽ là một cơ hội để mở mang hiểu biết, tích lũy trải nghiệm và lưu giữ những ký ức đáng quý.</p>
+      <div class="quote">“Thế giới rộng lớn ngoài kia luôn có những điều tuyệt vời đang chờ mình khám phá.”</div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Made with ♡ by Đỗ Bảo Ngọc</strong></p>
+    <p>Cảm ơn bạn đã ghé thăm website của mình!</p>
+  </footer>
+</body>
+</html>
